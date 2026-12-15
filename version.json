@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "release_date": "2026-12-15",
-  "title": "Mise à jour Dec2026 v1.0.3",
-  "title_ar": "تحديث المنظومة v1.0.3",
+  "title": "Mise à jour Dec2026 v1.0.4",
+  "title_ar": "تحديث المنظومة v1.0.4",
   "changelog": [
     "Mise à jour réglementaire : Nouveau formulaire officiel du Bénéficiaire Effectif (Décret exécutif n° 26-163 du 20 avril 2026 — Annexe 1 Sociétés commerciales, sans en-tête Journal officiel)",
     "Support multi-bénéficiaires effectifs par année (Art. 10), champs Déclarant, NIN, Direct/Indirect et Documents présentés avec migration SQLite automatique",
